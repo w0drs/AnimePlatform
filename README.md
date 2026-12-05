@@ -34,14 +34,14 @@
 
 **Машинное обучение и векторный поиск**
 - sentence-transformers (`all-MiniLM-L6-v2`, 384-мерные эмбеддинги)
-- Qdrant — векторная база данных
+- LanceDB — векторная база данных
 - implicit (ALS) — коллаборативная фильтрация с Cython-оптимизацией
 - scikit-learn, scipy, numpy, pandas
 
 **Базы данных и кэш**
 - PostgreSQL (два независимых инстанса)
 - Redis
-- QDrant
+- LanceDB
 
 **Инфраструктура**
 - Docker, Docker Compose
