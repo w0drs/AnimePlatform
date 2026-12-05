@@ -18,7 +18,7 @@
 | **Frontend Service** | Python 3.11, FastAPI, Jinja2 | 8000 | Серверный рендеринг HTML, API Gateway, агрегация данных |
 | **Content Service** | Python 3.11, FastAPI, PostgreSQL | 8001 | Управление аниме, жанрами, студиями, новостями |
 | **Auth & Users Service** | Go 1.25, Chi, pgx, PostgreSQL | 8002 | Аутентификация (JWT), пользователи, комментарии, избранное |
-| **Recommendations Engine** | Python 3.11, FastAPI, Qdrant | 8003 | Генерация контентных и коллаборативных рекомендаций |
+| **Recommendations Engine** | Python 3.11, FastAPI, LanceDB | 8003 | Генерация контентных и коллаборативных рекомендаций |
 | **PostgreSQL (Content)** | PostgreSQL | 5432 | Хранение аниме-контента и новостей |
 | **PostgreSQL (Auth)** | PostgreSQL | 5432 | Хранение пользователей, сессий, комментариев, избранного |
 | **Redis** | Redis | 6379 | Кэширование сессий и временных данных |
